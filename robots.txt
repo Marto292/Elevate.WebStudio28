@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://elevatewebstudio28.netlify.app/sitemap.xml

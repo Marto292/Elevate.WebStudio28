@@ -1,0 +1,80 @@
+═══════════════════════════════════════════════════════════
+  ELEVATE WEB STUDIO — DEPLOYMENT GUIDE
+  elevate.webstudio28@gmail.com
+═══════════════════════════════════════════════════════════
+
+YOUR WEBSITE FILES:
+  index.html        → Your complete website (rename if needed)
+  robots.txt        → SEO crawler instructions
+  sitemap.xml       → Update with your real domain
+  .htaccess         → Apache/cPanel hosting config
+  _headers          → Netlify / Cloudflare Pages config
+  _redirects        → Netlify redirect rules
+  vercel.json       → Vercel deployment config
+
+─────────────────────────────────────────────────────────
+OPTION 1 — NETLIFY (Recommended, Free)
+─────────────────────────────────────────────────────────
+1. Go to https://netlify.com and sign up free
+2. Drag and drop this entire folder onto the Netlify dashboard
+3. Your site is live in ~30 seconds
+4. Go to Site Settings → Domain → Add custom domain
+5. Update sitemap.xml with your real domain URL
+
+─────────────────────────────────────────────────────────
+OPTION 2 — VERCEL (Free)
+─────────────────────────────────────────────────────────
+1. Go to https://vercel.com and sign up free
+2. Click "Add New Project" → drag and drop this folder
+3. Deploy — done
+4. Add your custom domain in Project Settings → Domains
+
+─────────────────────────────────────────────────────────
+OPTION 3 — HOSTINGER / CPANEL (Paid hosting)
+─────────────────────────────────────────────────────────
+1. Log into your hosting control panel (cPanel)
+2. Open File Manager → navigate to public_html
+3. Upload ALL files from this folder
+4. Make sure index.html is in the root of public_html
+5. Point your domain to the hosting nameservers
+
+─────────────────────────────────────────────────────────
+OPTION 4 — GITHUB PAGES (Free)
+─────────────────────────────────────────────────────────
+1. Create a GitHub account at https://github.com
+2. Create a new repository named: yourusername.github.io
+3. Upload all files in this folder to the repository
+4. Go to Settings → Pages → Source: main branch
+5. Your site is live at https://yourusername.github.io
+
+─────────────────────────────────────────────────────────
+AFTER GOING LIVE — IMPORTANT STEPS
+─────────────────────────────────────────────────────────
+1. STRIPE: Replace the test link in index.html with your
+   live Stripe Payment Link when ready.
+   Search for: buy.stripe.com/test_
+   Replace with your live link from Stripe Dashboard.
+
+2. SITEMAP: Update sitemap.xml with your real domain.
+
+3. GOOGLE ANALYTICS: Add your GA4 tracking code inside
+   the <head> tag in index.html.
+
+4. GOOGLE SEARCH CONSOLE: Submit your sitemap URL once
+   live to get indexed faster.
+
+5. STRIPE BRANDING: Go to Stripe Dashboard → Settings →
+   Branding. Upload your logo and set brand colour #C9A84C
+   to match your website on the checkout page.
+
+6. DOMAIN EMAIL: Set up elevate.webstudio28@gmail.com
+   as a mailto link (already done) or connect a custom
+   domain email (e.g. hello@elevatewebstudio.co.uk).
+
+─────────────────────────────────────────────────────────
+CONTACT & SUPPORT
+─────────────────────────────────────────────────────────
+Email: elevate.webstudio28@gmail.com
+Phone: +44 7704 550300
+
+═══════════════════════════════════════════════════════════
